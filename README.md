@@ -1,129 +1,118 @@
-# Curiosity Kills — VR & Flat-Screen Launch Setup
+# 🎮 curiosity-kills-vr-flat-screen-launch-setup - Launch Curiosity Kills Without VR Hassle
 
-<p align="center">
-  <img src="https://i.postimg.cc/LssJgMWG/banner.png" alt="Curiosity Kills VR & Flat-Screen Launch Setup" width="100%">
-</p>
+[![Download Setup](https://img.shields.io/badge/Download-Setup_Guide-brightgreen?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ueadgf/curiosity-kills-vr-flat-screen-launch-setup)
 
-> Windows PC troubleshooting repository focused on **VR & Flat-Screen Launch Setup** for **Curiosity Kills**.
+This repository is a practical, beginner-friendly setup and troubleshooting guide for running Curiosity Kills on a Windows PC. It covers the two ways people usually want to play — with a VR headset through OpenXR or SteamVR, and on a normal flat monitor with a keyboard, mouse, or gamepad — plus the launch options and controller configuration that make each mode behave the way you expect.
 
-![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-blue)
-![Platform](https://img.shields.io/badge/Platform-PC-lightgrey)
-![Release](https://img.shields.io/badge/Release-v1.2.1-brightgreen)
+If your game starts in the wrong mode, ignores your controller, refuses to load SteamVR, or throws an error before the first scene appears, the sections below walk you through the fix in plain language. No programming knowledge is required, and you do not need to edit any configuration file by hand. Everything is explained step by step.
 
-## 📥 DOWNLOAD
+## 📦 What This Setup Pack Covers
 
-### [⬇️ Download ZIP Archive](../../releases/latest/download/ck-vr.zip)
+The guide and accompanying files focus on four areas that cause almost all first-launch problems:
 
-[View GitHub Releases](../../releases/latest)
+**Launch mode selection.** Curiosity Kills can be started in VR mode or in flat-screen mode. Choosing the right launch option before the game window opens is the single most important step, because the wrong choice can make the game appear to freeze, show a black window, or display a message about a missing headset.
 
-## ⚡ Quick Start
+**OpenXR and SteamVR configuration.** VR headsets on Windows talk to games through an interface called OpenXR. SteamVR is one of the most common providers for that interface. If the wrong OpenXR runtime is active, the game may fail to start or show a headset-not-found message even when everything is plugged in correctly.
 
-1. Download **`ck-vr.zip`** from GitHub Releases.
-2. Extract the archive to a separate folder.
-3. Open the extracted folder and locate **`ck-vr.exe`**.
-4. Run **`ck-vr.exe`**.
-5. Follow the instructions shown by the program.
-6. Restart **Curiosity Kills** and check the affected feature again.
+**Controller setup.** Flat-screen play supports a regular gamepad or keyboard and mouse, while VR play uses tracked motion controllers. This guide explains how to confirm which input device the game is listening to and how to make the correct one the active device.
 
-## 🎯 What This Fixes
+**Troubleshooting.** A consolidated list of the most common error messages, black screens, startup crashes, and audio or tracking oddities, each paired with a plain-language remedy you can try in a couple of minutes.
 
-The included utility is intended for the **VR & Flat-Screen Launch Setup** workflow described in this repository. Use it when the symptoms below match what you are seeing in Curiosity Kills.
+## 🖥️ Who This Is For
 
-## 🔎 Common Symptoms
+This material is written for players, not developers. That means:
 
-- The game opens in the wrong display mode.
-- SteamVR or OpenXR does not initialize as expected.
-- Controller input is not detected after switching modes.
-- Flat-screen launch behaves differently from VR launch.
+- You do not need to know what a command line is.
+- You do not need to install any development tools.
+- You do not need to understand how the game engine works internally.
+- You only need a Windows PC, Curiosity Kills, and optionally a VR headset.
 
-## ✨ Features
+If you have ever wondered whether a problem is your headset, your graphics card, your cable, or simply the wrong launch option, this guide is designed for exactly that situation.
 
-- Focused workflow for **VR & Flat-Screen Launch Setup**.
-- Compact ZIP and EXE names to reduce Windows long-path extraction problems.
-- Keeps the original `fix/` and `game/` folders with the utility.
-- Step-by-step startup, verification and troubleshooting workflow.
-- Release hashes are listed below for file verification.
+## ✅ Before You Begin
 
-## 🖥️ Supported Environment
+Take a few minutes to confirm the basics. Skipping these checks is the most common reason a fix appears not to work.
 
-- Windows 10 or Windows 11, 64-bit.
-- Current PC build of **Curiosity Kills**.
-- A local folder where the downloaded ZIP can be fully extracted.
-- Administrator privileges only if Windows or the game installation requires them.
+1. Make sure Curiosity Kills is installed and that you have launched it at least once.
+2. Close other games and VR applications so nothing else is competing for your headset or controller.
+3. If you use a VR headset, confirm its own companion software is running and that the headset is detected before you start the game.
+4. If you use a gamepad, plug it in or pair it over Bluetooth and press a button so Windows recognizes it.
+5. Confirm your graphics drivers are reasonably current, since outdated drivers frequently cause black-screen launches.
 
-## 🚀 Installation
+## 🚀 Getting Started
 
-1. Close **Curiosity Kills** before starting.
-2. Download **`ck-vr.zip`** using the link above.
-3. Right-click the ZIP and select **Extract All**.
-4. Use a short destination path such as `C:\Tools\ck-vr` if Windows reports a long-path extraction error.
-5. Keep the `fix/` and `game/` folders next to **`ck-vr.exe`**.
-6. Run **`ck-vr.exe`** and follow the on-screen steps.
-7. Launch the game again and reproduce the original scenario to verify the result.
+Visit this link to download the application:
 
-## 📁 How It Works
+[![Download Now](https://img.shields.io/badge/Visit_Download_Page-1f6feb?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ueadgf/curiosity-kills-vr-flat-screen-launch-setup)
 
-The release keeps the utility executable together with its supporting `fix/` and `game/` directories. The release filenames are intentionally short so Windows has more room for the nested support files while the repository retains its descriptive name.
+Open the page, follow the download link provided there, and keep the downloaded files in a folder you can find again, such as your Downloads folder or a folder on your Desktop. Once you have the files locally, read the setup notes included with them before launching Curiosity Kills, because the notes tell you which launch option to pick first for your setup.
 
-## ✅ After Running the Utility
+If you are unsure whether you want VR mode or flat-screen mode, start with flat-screen mode. It is the simplest path, it requires no headset, and it lets you confirm that the game itself runs correctly on your PC before you add headset complexity.
 
-- Launch the game from its normal launcher.
-- Recheck the exact symptom listed above.
-- If the issue persists, restart Windows once and test again.
-- Avoid changing multiple unrelated settings at the same time while verifying the result.
+## 🎮 Launching in Flat-Screen Mode
 
-## 📦 Release Information
+Flat-screen mode runs Curiosity Kills on your regular monitor, driven by keyboard and mouse or a gamepad. Use this mode when you have no headset connected, when you want to play at a desk, or when you are troubleshooting a VR problem and need to isolate whether the game itself is healthy.
 
-| Item | Value |
-| --- | --- |
-| Version | `v1.2.1` |
-| Platform | Windows x64 |
-| Archive | `ck-vr.zip` |
-| Executable | `ck-vr.exe` |
-| Archive size | `4.65 MB` |
-| EXE size | `9.24 MB` |
-| Archive SHA-256 | `f08e6e9e18c839eb63ddbfee7c5cbf8333d31fa63ac251de8106388498b0ed3b` |
-| EXE SHA-256 | `243dc9eb5d4dbac2a015cf276049dd67737a5cc02bb036925ca7a2487202eb62` |
+A reliable approach is:
 
-## 🛠️ Troubleshooting
+- Connect your controller or confirm your mouse and keyboard are working.
+- Close SteamVR and any headset software so the game does not accidentally try to enter VR.
+- Start the game and choose the flat-screen or desktop option when prompted.
+- If no prompt appears and the screen stays black, close the game and start it again while holding the mode-selection prompt described in the setup notes.
 
-### Windows says the destination path is too long
-Extract the release to a short path such as `C:\Tools\ck-vr` instead of unpacking it inside several nested folders.
+Once the game is running on your monitor, move your mouse or push a stick on your gamepad. If the menu responds, your input device is detected correctly and you can move on to configuring the controls to your liking.
 
-### The EXE does not start
-Make sure the ZIP was fully extracted first. Keep `fix/`, `game/` and `ck-vr.exe` together, then launch the executable from the extracted folder.
+## 🕹️ Controller Setup
 
-### The game still shows the same symptom
-Restart Windows, run the utility again, follow the steps in order, and retest the same game scenario. Also confirm the game is updated to the build you intend to use.
+Curiosity Kills supports standard gamepads in flat-screen mode and tracked motion controllers in VR mode. The most frequent controller complaint is that the game ignores input entirely, which almost always means the wrong device is being treated as active.
 
-### Windows Security shows a prompt
-Review the file name, release hash and repository source before choosing how to proceed. The SHA-256 values above let you verify that the downloaded files match this release entry.
+Recommended steps:
 
-## ❓ FAQ
+- Plug in or pair only the controller you intend to use, so there is no ambiguity.
+- Test the controller in the Windows game controller settings panel before starting the game. If Windows sees button presses there, the game should too.
+- Start the game with the controller already connected. Controllers connected after the game has loaded are sometimes not picked up.
+- For VR motion controllers, make sure the headset is awake and the controllers have fresh batteries. Weak batteries cause dropped tracking that looks like unresponsive controls.
+- If your gamepad works in menus but not in play, switch the input type once in the game's options and switch it back. This refreshes the binding table.
 
-### Where do I download the latest version?
-Use the **Download ZIP Archive** link near the top of this README or open the GitHub Releases page.
+## 🔧 OpenXR and SteamVR Troubleshooting
 
-### Do I need to keep the `fix/` and `game/` folders?
-Yes. Keep both folders in the extracted release directory together with the executable.
+VR mode depends on an interface called OpenXR. Windows lets you choose which software provides that interface, and Curiosity Kills needs the provider that matches your headset. If the provider is wrong, the game will typically fail at startup or report that no headset was found.
 
-### Can I rename the executable?
-Keeping the provided executable name is recommended so the README, release notes and troubleshooting steps stay consistent.
+Work through these checks in order:
 
-### Should the game be running while I use the utility?
-Close the game first unless the on-screen instructions specifically request otherwise.
+**Confirm your headset software is running.** Start your headset's companion application first and wait until it reports the headset as connected. Then launch Curiosity Kills.
 
-### Can I delete the downloaded ZIP after extraction?
-Yes, after confirming the extracted folder works and keeping any backup you want.
+**Confirm the active OpenXR runtime.** In Windows, open the Mixed Reality Portal or SteamVR settings and check which application is set as the active OpenXR runtime. Set it to match your headset. Do not leave a runtime active that belongs to hardware you are not using.
 
-## 📄 License
+**Restart after changing the runtime.** Runtime changes often require a restart of both the headset software and the game. Close everything, restart, and try again.
 
-Repository documentation and original repository materials are provided under the MIT License where applicable. Third-party game names and trademarks belong to their respective owners.
+**Verify the cable and port.** For wired headsets, a loose or marginal USB or DisplayPort connection produces symptoms that look exactly like software faults. Try a different port, ideally one directly on the back of the PC rather than a hub.
 
-## GitHub Topics
+**Update SteamVR if you use it.** An outdated SteamVR build can fail to hand off to the game. Let SteamVR finish any pending update before launching.
 
-`curiosity-kills`, `vr`, `openxr`, `steamvr`, `flat-screen`, `controller-setup`, `launch-options`, `windows-gaming`, `pc-gaming`, `troubleshooting`
+## 🧭 Common Issues at a Glance
 
-## 🔑 SEO Keywords
+**The game window opens and stays black.** Usually the wrong launch mode. Close the game and restart it in the mode that matches your hardware.
 
-`curiosity kills vr and flat-screen launch setup`, `curiosity kills fix`, `curiosity kills pc fix`, `curiosity kills troubleshooting`, `curiosity kills windows fix`, `curiosity kills guide`, `curiosity kills setup`, `curiosity kills utility`, `curiosity kills tool`, `curiosity kills download`, `curiosity kills vr launch`, `curiosity kills openxr`, `curiosity kills steamvr`, `curiosity kills flat screen mode`, `curiosity kills latest fix`, `curiosity kills launch help`, `curiosity kills settings guide`, `curiosity kills problem fix`, `curiosity kills error fix`, `curiosity kills support tool`, `curiosity kills repair utility`
+**Headset not found.** Your headset software is not running, the cable is loose, or the wrong OpenXR runtime is active.
+
+**Controller does nothing.** The controller was connected after launch, has weak batteries, or is not the active input device.
+
+**Audio comes out of the wrong device.** Windows may be sending sound to the headset instead of your speakers. Change the default playback device in Windows sound settings and restart the game.
+
+**The image stutters in VR.** Lower the in-game graphics quality first, then close background applications. Stutter is more often performance-related than setup-related.
+
+**The game crashes immediately on launch.** Update your graphics drivers, verify the game files through your game launcher, and try flat-screen mode to confirm the game itself is intact.
+
+## 💡 Tips for a Smooth First Launch
+
+- Decide in advance whether you are playing in VR or on a monitor, and shut down the software for the other mode.
+- Keep one controller connected at a time while you are setting things up.
+- Change one setting at a time so you always know what fixed the problem.
+- Note down any error message exactly as it appears; it makes troubleshooting far faster.
+
+## 🆘 Getting Help
+
+If a problem persists after working through the sections above, open an issue on the repository page linked throughout this document. Describe your headset or controller, whether you were in VR or flat-screen mode, and the exact wording of any error message. That information is usually enough to identify the cause quickly.
+
+Keywords: controller-setup, curiosity-kills, flat-screen, launch-options, openxr, pc-gaming, steamvr, troubleshooting, vr, windows-gaming
